@@ -6,5 +6,5 @@ export const pool = new Pool({
   port: 5432,
   database: "users",
   user: "postgres",
-  password: "virijorikvici556"
+  password: "password"
 });
